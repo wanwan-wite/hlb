@@ -4848,7 +4848,7 @@ Minimum version required to store current data is: `+A+`.
       <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
     </svg>
     <span class="toolbar-restore-label">设置</span>
-    <span class="restore-hint">点击增加幸运值<em>点开看看 ✦</em></span>
+    <span class="restore-hint">点击增加幸运值<em>点开看看 ✦</em><b class="restore-arrow" aria-hidden="true">↗</b></span>
   </button>
 
   <style>
@@ -4878,6 +4878,21 @@ Minimum version required to store current data is: `+A+`.
     @keyframes restoreHintBreath {
       0%, 100% { opacity: .58; transform: translateY(0); }
       50%      { opacity: .96; transform: translateY(-2px); }
+    }
+    .restore-arrow {
+      position: absolute;
+      top: -15px;
+      right: 0;
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1;
+      color: var(--accent, #ffd75e);
+      text-shadow: 0 1px 2px #000, 0 0 8px var(--accent-soft, rgba(255, 215, 94, .3));
+      animation: restoreArrowNudge 1.9s ease-in-out infinite;
+    }
+    @keyframes restoreArrowNudge {
+      0%, 100% { transform: translate(0, 0); opacity: .55; }
+      50%      { transform: translate(3px, -4px); opacity: 1; }
     }
     @media (max-width: 520px) {
       .restore-hint { top: calc(100% + 20px); font-size: 10.5px; }
