@@ -4795,8 +4795,7 @@ Minimum version required to store current data is: `+A+`.
   <h1
     id="greeting"
     class="greeting"
-    title="点击编辑祝福语（Enter 确认）"
-    aria-label="生日祝福语，点击可修改"
+    aria-label="生日祝福语"
   >Happy Birthday</h1>
 
   <div class="toolbar" role="toolbar" aria-label="圣诞树控制栏">
@@ -4889,6 +4888,17 @@ Minimum version required to store current data is: `+A+`.
     #letter-intro * {
       font-family: "Songti SC", SimSun, "宋体", STSong, "Noto Serif SC",
                    "Source Han Serif SC", serif !important;
+    }
+
+    /* 移除树前祝福诗与全部文案编辑入口 */
+    #intro-poetry,
+    #blessing-modal,
+    #btn-blessing {
+      display: none !important;
+    }
+    #greeting {
+      pointer-events: none;
+      cursor: default;
     }
   </style>
   <button id="btn-landscape" class="landscape-toggle" type="button" hidden>横屏</button>
