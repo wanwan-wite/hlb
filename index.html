@@ -4883,6 +4883,13 @@ Minimum version required to store current data is: `+A+`.
     @media (max-width: 520px) {
       .restore-hint { top: calc(100% + 20px); font-size: 10.5px; }
     }
+
+    /* 信封 / 信件整屏统一为宋体 */
+    #letter-intro,
+    #letter-intro * {
+      font-family: "Songti SC", SimSun, "宋体", STSong, "Noto Serif SC",
+                   "Source Han Serif SC", serif !important;
+    }
   </style>
   <button id="btn-landscape" class="landscape-toggle" type="button" hidden>横屏</button>
 
